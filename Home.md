@@ -1,0 +1,1 @@
+This wiki is my personal guide to customizing Firefox on Fedora Workstation, documenting tips and discoveries for easy reference.
